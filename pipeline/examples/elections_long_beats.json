@@ -1,0 +1,49 @@
+[
+ ["Election ka Hisab", [
+  ["h_vote", "2024 mein BJP ko sirf 36 percent vote mile... lekin seatein mili 44 percent!"],
+  ["h_one", "Aur Tamil Nadu mein ek seat... sirf EK vote se jeeti gayi!"],
+  ["h_qs", "To vote seat mein badalta kaise hai? Rajya Sabha ka MP kaun chunta hai? Aur hung assembly mein sarkar kaise banti hai?"],
+  ["h_three", "Aaj is video mein... Lok Sabha, Rajya Sabha aur Vidhan Sabha ka poora hisab, aasaan bhasha mein."],
+  ["h_upsc", "UPSC ki tayyari ho ya bas khabar samajhni ho... ye video end tak dekhna."],
+  ["h_sub", "Aur haan... aisi har khabar ka asli hisab chahiye, to abhi channel subscribe karo! Chalo shuru karte hain."]]],
+ ["Lok Sabha ka Game", [
+  ["l_sadan", "Sabse pehle... Lok Sabha. Ise kehte hain janta ka sadan, kyunki iske MP ko aap seedha vote dete ho."],
+  ["l_543", "Poore desh ko 543 hisson mein baanta gaya hai. Har hissa ek constituency hai, aur har constituency se ek MP jaata hai."],
+  ["l_272", "Ab sarkar banane ke liye chahiye... aadhe se zyada seatein. 543 ka aadha hua 271 point 5... to jaadui number hai 272!"],
+  ["l_2024", "2024 mein BJP akele 240 seatein laayi... 272 se 32 kam. Isliye allies ki zaroorat padi, aur NDA ne milkar 293 seatein le kar sarkar banayi. Doosri taraf INDIA gathbandhan ko mili 232."],
+  ["l_flow", "Yaani... aapka ek vote seedha PM nahi chunta. Aap MP chunte ho... aur majority waale MP milkar PM chunte hain."]]],
+ ["36% Vote, 44% Seat?", [
+  ["f_q", "Ab aata hai sabse interesting sawaal... 36 percent vote pe 44 percent seat kaise?"],
+  ["f_race", "Iska jawab hai ek system... First Past The Post. Matlab race mein jo sabse aage, wahi jeeta. Use 50 percent vote ki zaroorat nahi."],
+  ["f_abc", "Socho ek seat pe teen candidate hain. A ko 40 percent, B ko 35, C ko 25. A jeet gaya... jabki 60 percent logon ne use vote hi nahi diya!"],
+  ["f_grid", "Jab yahi cheez sau-sau seaton pe hoti hai... to chhote margin se jeetne waali party ki seatein, uske vote percent se kahin zyada ho jaati hain."],
+  ["f_tvk", "Tamil Nadu 2026 dekho. Vijay ki TVK ko mile 34.9 percent vote... aur seatein mili 108, yaani lagbhag 46 percent!"],
+  ["f_one", "Aur Tiruppattur seat pe to kamaal hua... jeet ka margin tha sirf EK vote! To agli baar koi bole mere ek vote se kya hoga... use ye video dikhana."]]],
+ ["Vidhan Sabha & Hung Assembly", [
+  ["v_seats", "Ab chalte hain state mein. Vidhan Sabha mein bhi yahi First Past The Post chalta hai. Bas seatein har state mein alag hain. Uttar Pradesh mein 403, Tamil Nadu mein 234."],
+  ["v_hung", "Tamil Nadu mein majority ke liye chahiye the 118. TVK ke paas the 108... 10 kam. Ise kehte hain... hung assembly. Kisi akele ke paas majority nahi!"],
+  ["v_gov", "Phir kya hota hai? Governor sabse badi party ya gathbandhan ko bulata hai, aur poochta hai... MLAs ka support dikhao. TVK ne doosri parties ke support se 120 MLAs ka aankda dikhaya. Vijay CM bane... lekin shart thi, Vidhan Sabha mein floor test paas karna hoga."],
+  ["v_floor", "Floor test matlab... sadan mein khule vote se saabit karo ki majority aapke saath hai. Yahi loktantra ka asli imtehaan hai."],
+  ["v_like", "Ab tak samajh aa raha hai? To video ko like karo... taaki ye un logon tak pahunche jo exam ki tayyari kar rahe hain!"]]],
+ ["Rajya Sabha ka Formula", [
+  ["r_intro", "Ab sabse confusing hissa... Rajya Sabha. Yahan aap vote nahi dete!"],
+  ["r_245", "Rajya Sabha mein 245 seatein hain. 233 ko states ke MLA chunte hain... aur 12 ko President nominate karte hain: kala, khel, vigyaan jaise kshetron ke log."],
+  ["r_perm", "Ye sadan kabhi bhang nahi hota. Har MP 6 saal ke liye aata hai, aur har 2 saal mein ek-tihaai retire hote hain."],
+  ["r_formula", "Ab formula dhyaan se suno. Har MLA ke vote ki value 100 maani jaati hai. Jeetne ke liye chahiye... kul MLA guna 100, bhaag seaton plus ek... aur phir plus ek."],
+  ["r_example", "Example lete hain. Maan lo Tamil Nadu ke 234 MLA... 6 seaton ke liye vote kar rahe hain. 23,400 bhaag 7... lagbhag 3,342. Plus ek... 3,343. Yaani ek seat ke liye lagbhag 34 MLA chahiye!"],
+  ["r_108", "To jis party ke paas 108 MLA hain... wo apne dum pe 3 seat nikaal sakti hai. Isliye Rajya Sabha ki taaqat, Vidhan Sabha ki seaton se aati hai."],
+  ["r_open", "Aur ek aur baat... yahan voting open ballot se hoti hai. MLA ko apna ballot party ke agent ko dikhana padta hai, taaki cross voting chhupi na rahe."]]],
+ ["Election Commission ke Andar", [
+  ["e_eci", "Ab dekhte hain... ye sab chunav karata kaun hai? Election Commission of India."],
+  ["e_mcc", "Jaise hi chunav ki tareekh ka elaan hota hai... Model Code of Conduct laagu ho jaata hai. Sarkar nayi yojanayein announce nahi kar sakti, aur parties ke liye niyam tay ho jaate hain."],
+  ["e_evm", "Phir aata hai voting ka din. EVM pe button dabao, aur bagal mein VVPAT machine 7 second ke liye ek parchi dikhati hai... ki vote sahi candidate ko gaya."],
+  ["e_strong", "Voting ke baad EVMs strong room mein seal hoti hain, CCTV aur suraksha ke saath. Counting waale din, candidates ke agent ke saamne round-by-round ginti hoti hai."],
+  ["e_form20", "Aur kuch EVMs ki VVPAT parchiyon ka milaan bhi kiya jaata hai. Phir har booth ka data Form 20 mein public hota hai... jise koi bhi dekh sakta hai."]]],
+ ["Seatein Kaun Tay Karta Hai?", [
+  ["d_q", "Aakhri sawaal... kis state ko kitni seat milegi, ye kaun tay karta hai? Iska jawab hai... Delimitation."],
+  ["d_freeze", "1976 se Lok Sabha ki seatein 1971 ki census pe freeze thi. Isliye aaj bhi 543."],
+  ["d_bill", "Lekin ab naya Delimitation Bill Parliament se paas ho chuka hai. Har state ki seatein 50 percent badhengi... yaani Lok Sabha 800 ke paar ja sakti hai, aur mahilaon ko 33 percent reservation milega."],
+  ["d_sides", "Sarkar ise mahila shakti ka kadam bata rahi hai... vipaksh chunavi naksha badalne ka aarop laga raha hai."],
+  ["d_sum", "To aaj ka hisab ye raha. Lok Sabha mein vote se MP, MP se PM. Vidhan Sabha mein MLA se CM. Aur Rajya Sabha mein... MLA se MP."],
+  ["d_end", "Ab aap batao... kya India ko First Past The Post hi rakhna chahiye, ya proportional system laana chahiye, jahan jitne vote utni seat? Apni raay comment mein zaroor likho... milte hain agle hisab mein!"]]]
+]
