@@ -1,0 +1,61 @@
+[
+ ["27,300 Bharti: Sach ya Jhooth?", [
+  ["h_claim", "Railway mein 27,300 naukriyan! Sirf 10th pass, salary 18,000 se shuru, aur form 1 January se!"],
+  ["h_viral", "Ye notice abhi WhatsApp, Facebook, YouTube... har jagah viral hai. Lakhon yuva form bharne ki taiyaari kar rahe hain."],
+  ["h_gadbad", "Lekin ruko... is notice mein ek aisi gadbad hai, jo shayad aapne notice nahi ki."],
+  ["h_plan", "Aaj is video mein hum is notice ki ek-ek line padhenge... aur phir check karenge ki ye sach hai ya jhooth."],
+  ["h_30s", "Video ke end mein main aapko wo tareeka bhi bataunga, jisse aap kisi bhi sarkari naukri ka notice 30 second mein check kar sakte ho."],
+  ["h_sub", "Aur haan... aisi har khabar ka asli hisab chahiye, to abhi channel subscribe karo! Chalo shuru karte hain."]]],
+ ["Viral Notice Kya Kehta Hai?", [
+  ["c_intro", "Sabse pehle dekhte hain... viral notice mein likha kya hai."],
+  ["c_posts", "Notice ke mutabik... Railway Recruitment Board ne Group D, yaani Level 1 ke 27,300 padon pe bharti nikaali hai."],
+  ["c_roles", "Isme Track Maintainer, Pointsman, aur alag-alag departments mein Assistant jaise pad bataye gaye hain. Engineering, Mechanical, Electrical, Signal aur Telecom... sab vibhaagon mein."],
+  ["c_dates", "Notice kehta hai... online form 1 January 2027 se shuru honge, aur aakhri tareekh hogi 1 February 2027."],
+  ["c_salary", "Salary ki baat karein to... 7th Pay Commission ke Level 1 mein basic pay 18,000 rupaye mahina, aur upar se allowances."],
+  ["c_cen", "Aur notice pe likha hai ek number... CEN number 09 slash 2026. Ye number yaad rakhna... aage bahut kaam aayega."],
+  ["c_dream", "Ab sochiye... 10th pass ke liye sarkari naukri, 18,000 se zyada salary, aur 27 hazaar se zyada seatein. Kaun nahi chahega?"],
+  ["c_share", "Isiliye ye notice itni tezi se share ho raha hai. Kuch news websites ne bhi ise chhaapa ki notice jaari ho gaya hai."],
+  ["c_twist", "Lekin yahin se kahani mein twist aata hai."]]],
+ ["Pehli Gadbad: CEN Number", [
+  ["n_recall", "Yaad hai wo number? CEN 09 slash 2026."],
+  ["n_what", "CEN ka matlab hai Centralised Employment Notification. Railway ki har badi bharti ko ek alag CEN number milta hai... bilkul jaise har train ka alag number hota hai."],
+  ["n_clash", "Ab dhyaan se suno. Railway Recruitment Board ki official PDF mein CEN 09 slash 2026 pehle se maujood hai... lekin wo Group D ki bharti nahi hai! Wo Isolated Categories ki alag bharti hai."],
+  ["n_two", "Yaani ek hi number pe do alag bhartiyan? Aisa hota nahi hai. Railway kabhi ek CEN number do baar use nahi karta."],
+  ["n_ten", "Aur maze ki baat... kuch websites pe yahi notice CEN 10 slash 2026 ke naam se chal raha hai. Ek hi notice, do alag number!"],
+  ["n_flag", "Ye pehla bada red flag hai."]]],
+ ["Media Bhi Confuse", [
+  ["m_q", "Ab sawaal ye hai... kya news waale bhi galat hain?"],
+  ["m_news", "Ek badi news website ne likha ki RRB ne 27,300 padon ka notice jaari kar diya hai. Lekin usi khabar mein ye bhi likha hai ki detailed notification abhi aaya hi nahi... aur koi official notice ka link nahi diya gaya."],
+  ["m_prep", "Wahin exam tayyari karwane wali websites keh rahi hain... RRB Group D ka naya notification abhi officially jaari nahi hua. Ek website ne to saaf likha ki ye viral notice reportedly fake hai."],
+  ["m_split", "Yaani media khud do hisson mein bata hua hai. Aur sabse zaroori baat... Railway ya PIB ne abhi tak is notice pe koi official bayaan nahi diya hai."],
+  ["m_real", "Haan, ye zaroor sach hai ki Railway is waqt Group D ki nayi bharti ki taiyaari kar raha hai. Reports ke mutabik lagbhag 30,000 padon ka notice December mein aa sakta hai."],
+  ["m_proof", "To asli bharti aa sakti hai... lekin ye viral notice uska official roop hai, iska koi saboot abhi nahi hai."],
+  ["m_like", "Ab tak ki jaanch achhi lagi? To video ko like karo... taaki ye un logon tak pahunche jo form bharne wale hain!"]]],
+ ["Fake Notices Ka Itihaas", [
+  ["p_intro", "Ye pehli baar nahi ho raha. Railway ke naam pe fake notice ka ek poora pattern hai."],
+  ["p_29", "2023 mein ek ad viral hua... Assistant Loco Pilot aur Technician ke lagbhag 29,000 padon ka. PIB Fact Check ne kaha... ye FAKE hai, Railway ne aisa koi ad jaari nahi kiya."],
+  ["p_rpf", "Usi saal RPF constable ke 19,800 padon ka notice viral hua. Railway mantralaya ne khud kaha... aisi koi bharti nahi nikli."],
+  ["p_ntpc", "Phir NTPC ke 30,307 padon ka notice aaya... RRB Prayagraj ne saaf kaha, ye bhramak hai."],
+  ["p_pattern", "Pattern dekho... hamesha ek bada number, 20 se 30 hazaar ke beech. Hamesha 10th ya 12th pass. Aur hamesha viral WhatsApp pe."],
+  ["p_why", "Kyunki jitna bada sapna dikhaoge... utne zyada log bina check kiye share karenge."]]],
+ ["Fake Notice Ka Asli Khel", [
+  ["s_why", "Ab sawaal... koi fake notice banata kyun hai? Jawab hai... paisa aur data."],
+  ["s_link", "Fake notice ke saath aksar ek link hota hai. Wahan form bharwaya jaata hai, aapka naam, phone, Aadhaar... aur kabhi-kabhi application fee bhi."],
+  ["s_wr", "Aur kuch log isse bhi aage jaate hain. Western Railway ki vigilance ne ek racket pakda, jisne naukri ke naam pe lagbhag 300 logon se 21 crore rupaye thag liye!"],
+  ["s_lakh", "Ek-ek candidate se 9 se 10 lakh rupaye liye gaye... fake documents ke saath."],
+  ["s_pib", "Aur yaad rakhna... PIB ne saaf kaha hai. Railway mein naukri sirf RRB ki pariksha paas karke milti hai. Koi shortcut nahi, koi setting nahi."]]],
+ ["Asli Bharti Kaise Aati Hai?", [
+  ["r_how", "To asli bharti ka notice kaise pehchanein? Process samajh lo."],
+  ["r_en", "Pehle Employment News, yaani Rozgar Samachar, mein ek short notice aata hai. Phir detailed CEN notification aata hai... RRB ki official website pe."],
+  ["r_site", "Official website hai... rrb dot indianrailways dot gov dot in. Aur desh ke 21 RRB ki apni websites, jinke address dot gov dot in pe khatam hote hain."],
+  ["r_steps", "Selection hota hai Computer Based Test se, phir Physical Test, phir Document Verification aur Medical."],
+  ["r_last", "Pichli baar ka example lo. CEN 09 slash 2025 mein 22,195 Group D pad aaye the. Short notice December 2025 mein aaya, form January-March 2026 mein bhare gaye, aur exam August 2026 mein hua."],
+  ["r_end", "Yaani asli bharti ka har kadam official website pe dikhta hai... WhatsApp forward pe nahi."]]],
+ ["Faisla + 30 Second Check", [
+  ["v_q", "To aaj ka hisab kya kehta hai?"],
+  ["v_verdict", "Viral 27,300 wala notice... abhi tak OFFICIAL NAHI hai. CEN number ki gadbad, koi official link nahi, aur Railway ki taraf se koi pushti nahi."],
+  ["v_3q", "Ab wo 30 second wala tareeka. Koi bhi naukri ka notice dikhe, to teen sawaal pucho."],
+  ["v_list", "Ek... kya ye official dot gov dot in website pe hai? Do... kya iska CEN number kisi aur bharti se takra raha hai? Teen... kya koi WhatsApp link pe fees maang raha hai? Agar haan... to ruko!"],
+  ["v_update", "Asli Group D notice jab bhi aayega, hum turant update video laayenge. Isliye subscribe karke bell icon zaroor dabao."],
+  ["v_end", "Aur ab aap batao... kya aapke paas bhi ye notice aaya tha? Aur aapne kya socha tha, sach ya jhooth? Comment mein likho... milte hain agle hisab mein!"]]]
+]
