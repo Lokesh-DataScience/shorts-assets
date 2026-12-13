@@ -1,0 +1,14 @@
+{
+  "slug": "whatsapp-sim-binding-long",
+  "date": "2026-12-13",
+  "format": "long 16:9, 3D (Remotion + Three.js)",
+  "duration_s": 270.3,
+  "voice": "Gemini TTS Charon (AI voice - turn on YouTube 'AI use' disclosure)",
+  "title": "WhatsApp SIM Binding Rule: Will WhatsApp Stop From 1 January? Explained",
+  "description": "Will WhatsApp stop working from 1 January if the SIM is not in your phone? On 10 December 2026 the government changed the SIM-binding rule for WhatsApp, Telegram, Signal and other messaging apps. Here is the full explanation: what SIM binding is, why the rule was brought in, how strict the original order was, what changed on 10 December, and what you should do now.\n\nChapters:\n0:00 Intro\n0:29 What is SIM binding?\n1:04 Why did the government bring this rule?\n1:38 How strict was the original rule?\n2:37 The 10 December U-turn\n3:26 What it means for you, and what to do\n4:14 Outro\n\nKey points:\n- DoT issued SIM-binding directions on 28 Nov 2025 for 8 apps: WhatsApp, Telegram, Signal, Snapchat, ShareChat, JioChat, Josh and Arattai. The deadline was later extended to 31 Dec 2026.\n- Per Reuters, a 10 Dec 2026 telecom ministry letter dropped the requirement that apps stop working when the registered SIM is removed, and asked for a graded rollout.\n- Existing users as of 31 Dec can keep using their accounts; apps will alert users whose SIM binding is incomplete.\n- Per the ministry, binding starts 1 Jan 2027 in a phased, non-intrusive way.\n- Still unclear: whether the 6-hour WhatsApp Web logout still applies, and how eSIM / dual-SIM checks will work.\n\nSources: Reuters (via IBTimes, Digit, Oneindia, India.com, 10-11 Dec 2026), DoT / Ministry of Communications (Dec 2025).\n\nIs this the right step against fraud, or a headache for ordinary users? Tell us in the comments.\n\n#WhatsApp #SIMBinding #KhabarKaHisab #TechNews #CyberFraud",
+  "tags": ["whatsapp sim binding", "sim binding rule", "whatsapp new rule", "whatsapp band 1 january", "whatsapp sim binding rule 2027", "dot sim binding", "whatsapp web logout 6 hours", "telegram sim binding", "sim binding kya hai", "whatsapp news", "cyber fraud india", "tech news hindi", "whatsapp rule change", "khabar ka hisab"],
+  "category": "28 Science & Technology",
+  "settings": {"made_for_kids": false, "ai_use_disclosure": true, "language": "Hindi", "chapters": "auto from description"},
+  "pinned_comment": "Quick summary: existing WhatsApp users will NOT be blocked on 1 January. The 'app stops when SIM is removed' condition was dropped on 10 Dec; binding will be phased in from 1 Jan 2027. Keep your WhatsApp number's SIM active. Questions? Ask below 👇",
+  "short_cut_idea": "Cut a 30-40 s Short from Chapter 4 (10 Dec U-turn) with a 'Sach ya Jhooth: 1 January se WhatsApp band?' hook."
+}

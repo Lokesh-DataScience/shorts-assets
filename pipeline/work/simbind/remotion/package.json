@@ -1,0 +1,1 @@
+{"name":"r3test","private":true,"dependencies":{"@react-three/drei":"^9.114.0","@react-three/fiber":"8.17.10","@remotion/cli":"4.0.390","@remotion/three":"4.0.390","react":"18.3.1","react-dom":"18.3.1","remotion":"4.0.390","three":"0.169.0"}}

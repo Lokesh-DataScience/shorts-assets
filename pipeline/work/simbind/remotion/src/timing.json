@@ -1,0 +1,365 @@
+{
+"total": 270.31,
+"lines": [
+{
+"i": 0,
+"start": 0.0,
+"end": 5.39,
+"speech": 4.927,
+"part": 0,
+"say": "1 January se aapka WhatsApp band ho jaayega? Kya SIM nikaala... aur app chalna band?"
+},
+{
+"i": 1,
+"start": 5.39,
+"end": 9.36,
+"speech": 3.454,
+"part": 0,
+"say": "Pichhle kuch dino se ye message har group mein ghoom raha hai."
+},
+{
+"i": 2,
+"start": 9.36,
+"end": 17.175,
+"speech": 7.411,
+"part": 0,
+"say": "Lekin ruko! 10 December ko sarkar ne is rule mein bada badlaav kar diya hai... jo zyaadatar videos aapko nahi bata rahe."
+},
+{
+"i": 3,
+"start": 17.175,
+"end": 22.712,
+"speech": 5.272,
+"part": 0,
+"say": "Aaj is video mein poora sach — SIM binding kya hai, ye rule aaya kyun, kya badla, aur aapko kya karna hai."
+},
+{
+"i": 4,
+"start": 22.712,
+"end": 29.143,
+"speech": 5.68,
+"part": 0,
+"say": "Aur haan, aisi har zaroori khabar ka poora hisaab chahiye, to abhi channel ko subscribe aur follow kar lo."
+},
+{
+"i": 5,
+"start": 29.143,
+"end": 32.282,
+"speech": 2.439,
+"part": 1,
+"say": "Chapter 1! SIM binding aakhir hai kya?"
+},
+{
+"i": 6,
+"start": 32.282,
+"end": 39.717,
+"speech": 6.957,
+"part": 1,
+"say": "Abhi kya hota hai? Aap WhatsApp ek baar OTP se chalu karte ho... aur phir SIM nikaal do, band kar do, ya phone hi badal do — account chalta rehta hai."
+},
+{
+"i": 7,
+"start": 39.717,
+"end": 44.089,
+"speech": 3.8,
+"part": 1,
+"say": "Yaani aapka number aur aapka app... ek baar ke baad alag-alag ho jaate hain."
+},
+{
+"i": 8,
+"start": 44.089,
+"end": 52.926,
+"speech": 8.353,
+"part": 1,
+"say": "SIM binding ka matlab hai — app ko aapke phone mein lagi asli, active SIM se baandh dena. Jaise taala aur chaabi."
+},
+{
+"i": 9,
+"start": 52.926,
+"end": 57.865,
+"speech": 4.45,
+"part": 1,
+"say": "Chaabi phone mein hai, to taala khulega. Chaabi nahi... to sawaal uthega."
+},
+{
+"i": 10,
+"start": 57.865,
+"end": 64.734,
+"speech": 6.549,
+"part": 1,
+"say": "Ye niyam sirf WhatsApp pe nahi, aath apps pe laga — WhatsApp, Telegram, Signal, Snapchat, ShareChat, JioChat, Josh aur Arattai."
+},
+{
+"i": 11,
+"start": 64.734,
+"end": 68.271,
+"speech": 3.149,
+"part": 2,
+"say": "Chapter 2! Sarkar ko ye rule laane ki zaroorat kyun padi?"
+},
+{
+"i": 12,
+"start": 68.271,
+"end": 69.865,
+"speech": 1.405,
+"part": 2,
+"say": "Jawab hai — online fraud."
+},
+{
+"i": 13,
+"start": 69.865,
+"end": 78.058,
+"speech": 7.725,
+"part": 2,
+"say": "Sarkar ke mutabik, scammers Indian number pe WhatsApp account banate hain... phir SIM band ho jaati hai, ya videsh chali jaati hai... lekin account chalta rehta hai."
+},
+{
+"i": 14,
+"start": 78.058,
+"end": 83.733,
+"speech": 5.212,
+"part": 2,
+"say": "Isi account se phir aata hai — \"Main bank se bol raha hoon\", \"Aapka parcel atka hai\", ya \"digital arrest\" wala call."
+},
+{
+"i": 15,
+"start": 83.733,
+"end": 91.822,
+"speech": 7.939,
+"part": 2,
+"say": "Telecom ministry ka kehna tha ki aise zyaadatar scammers videsh mein baithe hain, aur Indian numbers ke account istemaal karte hain — jinka SIM kab ka band ho chuka hai."
+},
+{
+"i": 16,
+"start": 91.822,
+"end": 98.306,
+"speech": 5.901,
+"part": 2,
+"say": "To idea simple tha — agar account SIM se bandha hoga, to SIM band hote hi account bhi kaam ka nahi rahega."
+},
+{
+"i": 17,
+"start": 98.306,
+"end": 101.327,
+"speech": 2.889,
+"part": 3,
+"say": "Chapter 3! Ab dekhiye, asli rule kitna sakht tha."
+},
+{
+"i": 18,
+"start": 101.327,
+"end": 109.841,
+"speech": 7.984,
+"part": 3,
+"say": "28 November 2025 ko Department of Telecommunications ne Telecom Cyber Security Rules ke tahat directions jaari kiye."
+},
+{
+"i": 19,
+"start": 109.841,
+"end": 114.256,
+"speech": 4.0,
+"part": 3,
+"say": "Pehla — phone mein registered SIM nahi, to app kaam nahi karega."
+},
+{
+"i": 20,
+"start": 114.256,
+"end": 120.133,
+"speech": 5.015,
+"part": 3,
+"say": "Doosra — WhatsApp Web aur desktop har chhe ghante mein logout ho jaayenge... phir se QR scan karo."
+},
+{
+"i": 21,
+"start": 120.133,
+"end": 126.682,
+"speech": 6.004,
+"part": 3,
+"say": "Pehle iske liye 90 din diye gaye, phir deadline badhakar 31 December 2026 kar di gayi."
+},
+{
+"i": 22,
+"start": 126.682,
+"end": 134.087,
+"speech": 6.567,
+"part": 3,
+"say": "Ab socho — dual SIM wale, videsh jaane wale, ya ek number se tablet aur laptop chalane wale... sabki mushkil."
+},
+{
+"i": 23,
+"start": 134.087,
+"end": 142.34,
+"speech": 7.42,
+"part": 3,
+"say": "Reuters ke mutabik, WhatsApp ne ise practical nahi maana. Bharat mein iske 50 crore se zyaada users hain — duniya mein sabse zyaada."
+},
+{
+"i": 24,
+"start": 142.34,
+"end": 150.467,
+"speech": 7.767,
+"part": 3,
+"say": "Company ne prastaav diya ki sirf high-risk users — lagbhag 3 se 4 percent — pe ye niyam lage. Lekin Home Ministry ki adhyakshata wali committee ne ye maang thukra di."
+},
+{
+"i": 25,
+"start": 150.467,
+"end": 157.087,
+"speech": 6.124,
+"part": 3,
+"say": "Agar ab tak ki jaankari kaam ki lagi, to video ko like kar do — taaki ye sach zyaada logon tak pahunche."
+},
+{
+"i": 26,
+"start": 157.087,
+"end": 161.031,
+"speech": 3.63,
+"part": 4,
+"say": "Chapter 4! Aur ab aata hai... 10 December ka bada mod."
+},
+{
+"i": 27,
+"start": 161.031,
+"end": 165.845,
+"speech": 4.268,
+"part": 4,
+"say": "Reuters ke mutabik, telecom ministry ne 10 December ko companies ko ek chitthi bheji."
+},
+{
+"i": 28,
+"start": 165.845,
+"end": 171.221,
+"speech": 4.995,
+"part": 4,
+"say": "Isme sabse badi baat — SIM nikaalte hi app band ho jaaye... ye zaroori shart hata di gayi hai."
+},
+{
+"i": 29,
+"start": 171.221,
+"end": 175.494,
+"speech": 3.745,
+"part": 4,
+"say": "Ab ye kaam ek saath nahi, dheere-dheere, \"graded\" tareeke se hoga."
+},
+{
+"i": 30,
+"start": 175.494,
+"end": 183.061,
+"speech": 6.985,
+"part": 4,
+"say": "31 December tak jo log WhatsApp, Telegram ya Signal chala rahe hain... wo apna account chalaate rahenge, chahe registered SIM phone mein na ho."
+},
+{
+"i": 31,
+"start": 183.061,
+"end": 188.234,
+"speech": 4.57,
+"part": 4,
+"say": "Jahan possible ho, account apne-aap SIM se link hoga, aur app aapko guide karega."
+},
+{
+"i": 32,
+"start": 188.234,
+"end": 196.144,
+"speech": 7.285,
+"part": 4,
+"say": "SIM binding poori nahi hui, to app aapko alert karega... aur aise account se chat karte waqt warning bhi dikha sakta hai, jo SIM se linked nahi hai."
+},
+{
+"i": 33,
+"start": 196.144,
+"end": 206.874,
+"speech": 10.369,
+"part": 4,
+"say": "Ministry ka kehna hai — binding 1 January 2027 se hi shuru hogi, lekin phased aur \"non-intrusive\" tareeke se. Pehle check, guidance aur madad... restriction sabse aakhir mein."
+},
+{
+"i": 34,
+"start": 206.874,
+"end": 211.74,
+"speech": 4.161,
+"part": 5,
+"say": "Chapter 5! Ab sabse zaroori sawaal — aap pe kya asar padega?"
+},
+{
+"i": 35,
+"start": 211.74,
+"end": 217.964,
+"speech": 5.721,
+"part": 5,
+"say": "Agar aap purane user ho — ghabraane ki zaroorat nahi. 1 January ko aapka WhatsApp achaanak band nahi hoga."
+},
+{
+"i": 36,
+"start": 217.964,
+"end": 223.668,
+"speech": 5.142,
+"part": 5,
+"say": "Reports ke mutabik, 1 January 2027 se naye account sirf SIM binding ke saath banenge."
+},
+{
+"i": 37,
+"start": 223.668,
+"end": 225.218,
+"speech": 1.101,
+"part": 5,
+"say": "To abhi teen kaam kar lo."
+},
+{
+"i": 38,
+"start": 225.218,
+"end": 230.849,
+"speech": 5.147,
+"part": 5,
+"say": "Ek — jis number pe WhatsApp chal raha hai, wo SIM active rakho, recharge band mat hone do."
+},
+{
+"i": 39,
+"start": 230.849,
+"end": 238.224,
+"speech": 6.87,
+"part": 5,
+"say": "Do — agar purana number band ho chuka hai, to app ke \"Change Number\" feature se account naye, chalu number pe shift kar lo."
+},
+{
+"i": 40,
+"start": 238.224,
+"end": 243.367,
+"speech": 4.758,
+"part": 5,
+"say": "Teen — \"kal se WhatsApp band\" jaise forward aage mat bhejo. Pehle official khabar check karo."
+},
+{
+"i": 41,
+"start": 243.367,
+"end": 254.236,
+"speech": 10.223,
+"part": 5,
+"say": "Aur kuch baatein abhi saaf nahi hain — jaise WhatsApp Web ka chhe ghante wala logout ab bhi lagu hai ya nahi, aur eSIM ya dual SIM pe check kaise hoga. Jaise hi update aayega, hum batayenge."
+},
+{
+"i": 42,
+"start": 254.236,
+"end": 260.671,
+"speech": 5.827,
+"part": 6,
+"say": "To ye tha SIM binding ka poora hisaab. Rule khatam nahi hua — bas naram aur dheere-dheere ho gaya hai."
+},
+{
+"i": 43,
+"start": 260.671,
+"end": 267.174,
+"speech": 5.735,
+"part": 6,
+"say": "Ab aap batao — fraud rokne ke liye ye sahi kadam hai, ya aam logon ke liye pareshaani? Comment mein zaroor likho."
+},
+{
+"i": 44,
+"start": 267.174,
+"end": 270.31,
+"speech": 3.077,
+"part": 6,
+"say": "Milte hain agli khabar ke hisaab ke saath... Khabar Ka Hisab."
+}
+]
+}

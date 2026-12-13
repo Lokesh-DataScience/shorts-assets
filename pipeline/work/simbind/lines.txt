@@ -1,0 +1,45 @@
+0|1 January se aapka WhatsApp band ho jaayega? Kya SIM nikaala... aur app chalna band?
+0|Pichhle kuch dino se ye message har group mein ghoom raha hai.
+0|Lekin ruko! 10 December ko sarkar ne is rule mein bada badlaav kar diya hai... jo zyaadatar videos aapko nahi bata rahe.
+0|Aaj is video mein poora sach — SIM binding kya hai, ye rule aaya kyun, kya badla, aur aapko kya karna hai.
+0|Aur haan, aisi har zaroori khabar ka poora hisaab chahiye, to abhi channel ko subscribe aur follow kar lo.
+1|Chapter 1! SIM binding aakhir hai kya?
+1|Abhi kya hota hai? Aap WhatsApp ek baar OTP se chalu karte ho... aur phir SIM nikaal do, band kar do, ya phone hi badal do — account chalta rehta hai.
+1|Yaani aapka number aur aapka app... ek baar ke baad alag-alag ho jaate hain.
+1|SIM binding ka matlab hai — app ko aapke phone mein lagi asli, active SIM se baandh dena. Jaise taala aur chaabi.
+1|Chaabi phone mein hai, to taala khulega. Chaabi nahi... to sawaal uthega.
+1|Ye niyam sirf WhatsApp pe nahi, aath apps pe laga — WhatsApp, Telegram, Signal, Snapchat, ShareChat, JioChat, Josh aur Arattai.
+2|Chapter 2! Sarkar ko ye rule laane ki zaroorat kyun padi?
+2|Jawab hai — online fraud.
+2|Sarkar ke mutabik, scammers Indian number pe WhatsApp account banate hain... phir SIM band ho jaati hai, ya videsh chali jaati hai... lekin account chalta rehta hai.
+2|Isi account se phir aata hai — "Main bank se bol raha hoon", "Aapka parcel atka hai", ya "digital arrest" wala call.
+2|Telecom ministry ka kehna tha ki aise zyaadatar scammers videsh mein baithe hain, aur Indian numbers ke account istemaal karte hain — jinka SIM kab ka band ho chuka hai.
+2|To idea simple tha — agar account SIM se bandha hoga, to SIM band hote hi account bhi kaam ka nahi rahega.
+3|Chapter 3! Ab dekhiye, asli rule kitna sakht tha.
+3|28 November 2025 ko Department of Telecommunications ne Telecom Cyber Security Rules ke tahat directions jaari kiye.
+3|Pehla — phone mein registered SIM nahi, to app kaam nahi karega.
+3|Doosra — WhatsApp Web aur desktop har chhe ghante mein logout ho jaayenge... phir se QR scan karo.
+3|Pehle iske liye 90 din diye gaye, phir deadline badhakar 31 December 2026 kar di gayi.
+3|Ab socho — dual SIM wale, videsh jaane wale, ya ek number se tablet aur laptop chalane wale... sabki mushkil.
+3|Reuters ke mutabik, WhatsApp ne ise practical nahi maana. Bharat mein iske 50 crore se zyaada users hain — duniya mein sabse zyaada.
+3|Company ne prastaav diya ki sirf high-risk users — lagbhag 3 se 4 percent — pe ye niyam lage. Lekin Home Ministry ki adhyakshata wali committee ne ye maang thukra di.
+3|Agar ab tak ki jaankari kaam ki lagi, to video ko like kar do — taaki ye sach zyaada logon tak pahunche.
+4|Chapter 4! Aur ab aata hai... 10 December ka bada mod.
+4|Reuters ke mutabik, telecom ministry ne 10 December ko companies ko ek chitthi bheji.
+4|Isme sabse badi baat — SIM nikaalte hi app band ho jaaye... ye zaroori shart hata di gayi hai.
+4|Ab ye kaam ek saath nahi, dheere-dheere, "graded" tareeke se hoga.
+4|31 December tak jo log WhatsApp, Telegram ya Signal chala rahe hain... wo apna account chalaate rahenge, chahe registered SIM phone mein na ho.
+4|Jahan possible ho, account apne-aap SIM se link hoga, aur app aapko guide karega.
+4|SIM binding poori nahi hui, to app aapko alert karega... aur aise account se chat karte waqt warning bhi dikha sakta hai, jo SIM se linked nahi hai.
+4|Ministry ka kehna hai — binding 1 January 2027 se hi shuru hogi, lekin phased aur "non-intrusive" tareeke se. Pehle check, guidance aur madad... restriction sabse aakhir mein.
+5|Chapter 5! Ab sabse zaroori sawaal — aap pe kya asar padega?
+5|Agar aap purane user ho — ghabraane ki zaroorat nahi. 1 January ko aapka WhatsApp achaanak band nahi hoga.
+5|Reports ke mutabik, 1 January 2027 se naye account sirf SIM binding ke saath banenge.
+5|To abhi teen kaam kar lo.
+5|Ek — jis number pe WhatsApp chal raha hai, wo SIM active rakho, recharge band mat hone do.
+5|Do — agar purana number band ho chuka hai, to app ke "Change Number" feature se account naye, chalu number pe shift kar lo.
+5|Teen — "kal se WhatsApp band" jaise forward aage mat bhejo. Pehle official khabar check karo.
+5|Aur kuch baatein abhi saaf nahi hain — jaise WhatsApp Web ka chhe ghante wala logout ab bhi lagu hai ya nahi, aur eSIM ya dual SIM pe check kaise hoga. Jaise hi update aayega, hum batayenge.
+6|To ye tha SIM binding ka poora hisaab. Rule khatam nahi hua — bas naram aur dheere-dheere ho gaya hai.
+6|Ab aap batao — fraud rokne ke liye ye sahi kadam hai, ya aam logon ke liye pareshaani? Comment mein zaroor likho.
+6|Milte hain agli khabar ke hisaab ke saath... Khabar Ka Hisab.
