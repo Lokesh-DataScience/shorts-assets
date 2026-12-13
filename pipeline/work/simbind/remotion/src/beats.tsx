@@ -2,7 +2,7 @@ import React from 'react';
 import {RoundedBox} from '@react-three/drei';
 import {COL, T3, Sim, Bubble, Phone, Lock, Globe, Calendar, Doc, Laptop, QR, Clock, Warn, Shield, Check, Cross, Btn, Tile, Envelope, Bar, Arrow, Person, Plane, Chain, Mat} from './lib3d';
 
-export type Ctx = {f: number; fps: number; dur: number; sp: (d?: number, damping?: number) => number; kw: (w: string) => number; lin: (a: number, b: number, from?: number, to?: number) => number};
+export type Ctx = {v?: boolean; f: number; fps: number; dur: number; sp: (d?: number, damping?: number) => number; kw: (w: string) => number; lin: (a: number, b: number, from?: number, to?: number) => number};
 export type Beat = {
 	three?: React.ReactNode; head?: string; headAt?: number; headCol?: string; headFg?: string;
 	sub?: string; subAt?: number; subCol?: string; subFg?: string; subTop?: number; html?: React.ReactNode;
@@ -41,13 +41,13 @@ export const BEATS: ((c: Ctx) => Beat)[] = [
 		const x = c.lin(c.kw('aur app'), c.kw('aur app') + 8);
 		return {
 			three: (
-				<group position={[0, -0.2 + fl(c.f), 0]} rotation={[0, fl(c.f, 0.25, 45), 0]} scale={c.sp(0)}>
+				<group position={[c.v ? -0.4 : 0, (c.v ? 0.9 : -0.2) + fl(c.f), 0]} rotation={[0, fl(c.f, 0.25, 45), 0]} scale={c.sp(0)}>
 					<Phone simOut={out} screen={x > 0.5 ? '#3a0f14' : '#0d2b20'}>
 						<group position={[0, 0.6, 0]}><Bubble w={1.2} h={0.32} color="#DCF8C6" /></group>
 						<group position={[-0.1, 0.1, 0]}><Bubble w={1.1} h={0.32} color="#fff" /></group>
 						{x > 0 ? <group position={[0, -0.6, 0.1]} scale={x}><Cross s={0.8} /></group> : null}
 					</Phone>
-					<group position={[2.9, 0.3, 0]} rotation={[0, -0.3, 0]} scale={c.sp(5) * 0.8}><Calendar top="JAN" big="1" /></group>
+					<group position={c.v ? [1.75, 0.9, 0.4] : [2.9, 0.3, 0]} rotation={[0, -0.3, 0]} scale={c.sp(5) * (c.v ? 0.55 : 0.8)}><Calendar top="JAN" big="1" /></group>
 				</group>
 			),
 			head: '1 JANUARY SE WHATSAPP BAND?', headCol: COL.red, headFg: W,
@@ -69,7 +69,7 @@ export const BEATS: ((c: Ctx) => Beat)[] = [
 	/* 2 Dec 10 */
 	(c) => ({
 		three: (
-			<group position={[0, 0, 0]} rotation={[0, fl(c.f, 0.3, 50), 0]} scale={c.sp(0)}>
+			<group position={[0, c.v ? 1.2 : 0, 0]} rotation={[0, fl(c.f, 0.3, 50), 0]} scale={c.sp(0)}>
 				<Calendar top="DEC" big="10" color={COL.teal} />
 			</group>
 		),
@@ -104,8 +104,8 @@ export const BEATS: ((c: Ctx) => Beat)[] = [
 	(c) => ({
 		three: (
 			<group position={[0, 0.2 + fl(c.f, 0.1), 0]} scale={c.sp(c.kw('subscribe') - 6) * (1 + 0.04 * Math.sin(c.f / 4))}>
-				<group position={[-2.1, 0, 0]}><Btn label="SUBSCRIBE" color={COL.red} w={4} /></group>
-				<group position={[2.4, 0, 0]}><Btn label="FOLLOW" color={COL.blue} w={3} /></group>
+				<group position={c.v ? [0, 0.8, 0] : [-2.1, 0, 0]}><Btn label="SUBSCRIBE" color={COL.red} w={4} /></group>
+				<group position={c.v ? [0, -0.7, 0] : [2.4, 0, 0]}><Btn label="FOLLOW" color={COL.blue} w={3} /></group>
 			</group>
 		),
 		head: 'HAR KHABAR KA POORA HISAAB', headCol: W,
@@ -379,10 +379,10 @@ export const BEATS: ((c: Ctx) => Beat)[] = [
 		return {
 			three: (
 				<group scale={c.sp(0)}>
-					<group position={[-1.6, 0, 0]} rotation={[0, 0.25, 0]}><Phone simOut={0.8} screen="#3a0f14" /></group>
-					<group position={[1.6, 0, 0.3]}><Arrow len={1.6} color={COL.red} /></group>
-					<group position={[3.6, 0, 0]} scale={c.sp(cut)}><Check s={1.3} /></group>
-					{c.f > cut ? <group position={[-1.6, 0, 0.6]} scale={c.sp(cut)}><Cross s={2.2} color={COL.yel} /></group> : null}
+					<group position={c.v ? [-0.5, 1.0, 0] : [-1.6, 0, 0]} rotation={[0, 0.25, 0]}><Phone simOut={0.8} screen="#3a0f14" /></group>
+					{c.v ? null : <group position={[1.6, 0, 0.3]}><Arrow len={1.6} color={COL.red} /></group>}
+					<group position={c.v ? [1.5, -0.2, 0.8] : [3.6, 0, 0]} scale={c.sp(cut)}><Check s={c.v ? 0.8 : 1.3} /></group>
+					{c.f > cut ? <group position={c.v ? [-0.5, 1.0, 0.6] : [-1.6, 0, 0.6]} scale={c.sp(cut)}><Cross s={2.2} color={COL.yel} /></group> : null}
 				</group>
 			),
 			head: '"SIM NIKALA = APP BAND" WALI SHART', headCol: W,
@@ -406,8 +406,8 @@ export const BEATS: ((c: Ctx) => Beat)[] = [
 	(c) => ({
 		three: (
 			<group scale={c.sp(0)}>
-				<group position={[-1.8, 0, 0]} rotation={[0, 0.3, 0]}><Phone simOut={0.9}><group position={[0, 0.3, 0]}><Bubble w={1.2} h={0.35} text="CHALU" /></group><group position={[0, -0.6, 0.05]} scale={c.sp(c.kw('chalaate'))}><Check s={0.7} /></group></Phone></group>
-				<group position={[2.2, 0.2, 0]} rotation={[0, -0.3, 0]} scale={0.8}><Calendar top="DEC 2026" big="31" color={COL.teal} /></group>
+				<group position={c.v ? [-0.6, 1.0, 0] : [-1.8, 0, 0]} rotation={[0, 0.3, 0]}><Phone simOut={0.9}><group position={[0, 0.3, 0]}><Bubble w={1.2} h={0.35} text="CHALU" /></group><group position={[0, -0.6, 0.05]} scale={c.sp(c.kw('chalaate'))}><Check s={0.7} /></group></Phone></group>
+				<group position={c.v ? [1.65, 2.1, 0.3] : [2.2, 0.2, 0]} rotation={[0, -0.3, 0]} scale={c.v ? 0.42 : 0.8}><Calendar top="DEC 2026" big="31" color={COL.teal} /></group>
 			</group>
 		),
 		head: '31 DEC TAK KE USERS: ACCOUNT CHALTA RAHEGA', headCol: COL.green, headFg: W,
@@ -464,8 +464,8 @@ export const BEATS: ((c: Ctx) => Beat)[] = [
 	(c) => ({
 		three: (
 			<group scale={c.sp(0)}>
-				<group position={[-1.8, 0, 0]} rotation={[0, 0.4 + fl(c.f, 0.2, 40), 0]}><Shield /></group>
-				<group position={[2, 0, 0]} rotation={[0, -0.3, 0]} scale={0.8}><Calendar top="JAN" big="1" color={COL.green} /></group>
+				<group position={c.v ? [-0.4, 0.9, 0] : [-1.8, 0, 0]} rotation={[0, 0.4 + fl(c.f, 0.2, 40), 0]}><Shield /></group>
+				<group position={c.v ? [1.7, 2.3, 0.2] : [2, 0, 0]} rotation={[0, -0.3, 0]} scale={c.v ? 0.42 : 0.8}><Calendar top="JAN" big="1" color={COL.green} /></group>
 			</group>
 		),
 		head: 'PURANE USERS: GHABRAO MAT', headCol: COL.green, headFg: W,
@@ -475,9 +475,9 @@ export const BEATS: ((c: Ctx) => Beat)[] = [
 	(c) => ({
 		three: (
 			<group scale={c.sp(0)}>
-				<group position={[-1.6, 0, 0]} rotation={[0, 0.3, 0]}><Phone><group position={[0, 0.2, 0]}><T3 text="NEW" size={0.4} color={COL.yel} depth={0.05} /></group></Phone></group>
-				<group position={[-1.6 + 2.6 - c.lin(c.kw('sirf'), c.kw('sirf') + 15) * 2.0, 0.9, 0.3]} rotation={[0, 0, -Math.PI / 2]} scale={0.32}><Sim /></group>
-				<group position={[2.6, 0.2, 0]} scale={c.sp(c.kw('sim binding')) * 1.0}><T3 text="SIM ZAROORI" size={0.45} color={COL.yel} /></group>
+				<group position={c.v ? [-0.8, 1.1, 0] : [-1.6, 0, 0]} rotation={[0, 0.3, 0]}><Phone><group position={[0, 0.2, 0]}><T3 text="NEW" size={0.4} color={COL.yel} depth={0.05} /></group></Phone></group>
+				<group position={[(c.v ? -0.8 : -1.6) + 2.6 - c.lin(c.kw('sirf'), c.kw('sirf') + 15) * 2.0, (c.v ? 2.0 : 0.9), 0.3]} rotation={[0, 0, -Math.PI / 2]} scale={0.32}><Sim /></group>
+				<group position={c.v ? [0.3, -1.05, 0.8] : [2.6, 0.2, 0]} scale={c.sp(c.kw('sim binding')) * (c.v ? 0.8 : 1.0)}><T3 text="SIM ZAROORI" size={0.45} color={COL.yel} /></group>
 			</group>
 		),
 		head: 'NAYE ACCOUNT: 1 JAN 2027 SE SIM BINDING', headCol: W,
@@ -558,9 +558,9 @@ export const BEATS: ((c: Ctx) => Beat)[] = [
 	(c) => ({
 		three: (
 			<group position={[0, -0.1, 0]}>
-				<group position={[-2.8, 1.0, 0]} scale={c.sp(c.kw('sahi'))} rotation={[0, 0.3, 0]}><Btn label="SAHI KADAM" color={COL.green} w={3.8} /></group>
-				<group position={[2.8, 1.0, 0]} scale={c.sp(c.kw('pareshaani'))} rotation={[0, -0.3, 0]}><Btn label="PARESHAANI" color={COL.red} w={3.8} /></group>
-				<group position={[0, -0.6 + fl(c.f, 0.08), 0.5]} scale={c.sp(c.kw('comment') - 6) * (1 + 0.04 * Math.sin(c.f / 4))}><Btn label="COMMENT KARO" color={COL.orange} w={4.6} /></group>
+				<group position={c.v ? [0, 2.2, 0] : [-2.8, 1.0, 0]} scale={c.sp(c.kw('sahi'))} rotation={[0, 0.3, 0]}><Btn label="SAHI KADAM" color={COL.green} w={3.8} /></group>
+				<group position={c.v ? [0, 0.8, 0] : [2.8, 1.0, 0]} scale={c.sp(c.kw('pareshaani'))} rotation={[0, -0.3, 0]}><Btn label="PARESHAANI" color={COL.red} w={3.8} /></group>
+				<group position={[0, (c.v ? -0.65 : -0.6) + fl(c.f, 0.08), 0.5]} scale={c.sp(c.kw('comment') - 6) * (1 + 0.04 * Math.sin(c.f / 4))}><Btn label="COMMENT KARO" color={COL.orange} w={c.v ? 4.0 : 4.6} /></group>
 			</group>
 		),
 		head: 'AAPKI RAAY?', headCol: COL.yel,

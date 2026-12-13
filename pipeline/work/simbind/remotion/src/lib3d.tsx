@@ -24,13 +24,13 @@ export const T3 = ({text, size = 0.6, color = '#fff', depth = 0.15, emissive = 0
 );
 
 /* camera: fly in on entry, then slow push + orbit */
-export const Rig = ({dur, z0 = 9, z1 = 7.6, orbit = 0.7, y = 0.4, look = [0, 0.55, 0]}: {dur: number; z0?: number; z1?: number; orbit?: number; y?: number; look?: number[]}) => {
+export const Rig = ({dur, z0 = 9, z1 = 7.6, orbit = 0.7, y = 0.4, look = [0, 0.55, 0], zMul = 1}: {dur: number; z0?: number; z1?: number; orbit?: number; y?: number; look?: number[]; zMul?: number}) => {
 	const f = useCurrentFrame();
 	const {camera} = useThree();
 	const fly = interpolate(f, [0, 18], [1, 0], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
 	const push = interpolate(f, [0, Math.max(dur, 30)], [z0, z1], {extrapolateRight: 'clamp', easing: Easing.inOut(Easing.sin)});
 	const ang = orbit * 0.12 * Math.sin(f / 70) + fly * 0.35;
-	const z = push + fly * 6;
+	const z = (push + fly * 6) * zMul;
 	camera.position.set(Math.sin(ang) * z + look[0], y + fly * 1.2 + 0.15 * Math.sin(f / 55), Math.cos(ang) * z + look[2]);
 	camera.lookAt(look[0], look[1], look[2]);
 	return null;
